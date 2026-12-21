@@ -1,0 +1,9 @@
+# local ignores - archie-bai5
+lazy-lock.json
+.DS_Store
+*.log
+build/
+.env.local
+Thumbs.db
+.env.*.local
+.direnv/
